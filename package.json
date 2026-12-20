@@ -1,0 +1,13 @@
+{
+  "name": "localworks",
+  "private": true,
+  "type": "module",
+  "version": "0.2.0",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "browser": "node scripts/browser.cjs",
+    "check": "node scripts/check.mjs"
+  }
+}

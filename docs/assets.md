@@ -1,0 +1,11 @@
+# Interface assets and source
+
+The selected LocalWorks concept supplies the original illustrated tap, plug and hammer in [trades.webp](../public/assets/trades.webp). The layout crops the shared artwork by trade. The LocalWorks mark is [local SVG](../public/mark.svg). [The leak picker](../public/tap.js) uses the original [tap still](../public/assets/tap.webp) and native controls. The interactive 3D model and runtime libraries were removed.
+
+- [Manrope](../public/assets/OFL.txt) and [DM Sans](../public/assets/dm-sans-OFL.txt) are self-hosted.
+- [Lucide](https://lucide.dev/) supplies [core SVGs](../public/icons.js) and [additional icons](../public/glyphs.js). See the [original licence](../public/assets/lucide-license.txt) and [current licence](../public/assets/lucide-current.txt).
+- The [trade picker](../ui/controls.jsx) uses the [shadcn/ui Base Nova dialog](https://ui.shadcn.com/docs/components/base/dialog), [Base UI tabs](https://base-ui.com/react/components/tabs) and Motion. The active tab indicator adapts [Elia Kuratli’s Arc UI Animated Tabs](https://docs.21st.dev/%40kuratlielia/components/tabs). [shadcn licence](../public/assets/shadcn-license.txt) and [Arc licence](../public/assets/arc-license.txt).
+- The earlier [React Bits TargetCursor](https://reactbits.dev/r/TargetCursor-JS-CSS.json) selection treatment informed the leak marker. The app uses CSS and native radios without a global pointer effect.
+- [The browser check](../scripts/browser.cjs) uploads locally drawn test images. Customer-facing profiles use each worker’s uploaded photo or initials. The test names, telephone placeholder and star ratings are isolated fixtures.
+
+Additional unused photographic assets from the earlier concept come from Pexels. Sources include [kitchen tap](https://www.pexels.com/video/man-fixing-the-faucet-on-the-kitchen-sink-7584858/), [plumbing](https://www.pexels.com/video/close-up-of-plumber-repairing-faucet-9890448/), [electrical](https://www.pexels.com/photo/an-electrician-using-screwdriver-to-repair-the-ac-power-plugs-and-sockets-5691589/) and [carpentry](https://www.pexels.com/photo/crop-man-installing-metal-hinge-5691498/). [Pexels licence](https://www.pexels.com/license/). These images do not represent registered workers.
