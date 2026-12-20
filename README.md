@@ -15,6 +15,10 @@ node server/index.mjs
 
 Open [LocalWorks](http://127.0.0.1:4427). Without a port setting the server listens on 4396. The local database is created automatically under `data/localworks.sqlite`. The old LocalWorks folder and database remain separate.
 
+## Deploy
+
+The repository includes a Render Blueprint for a Node.js 24 web service with a persistent SQLite disk. Deploy it from the Render dashboard, then confirm the service URL matches `PUBLIC_ORIGIN` in `render.yaml`. The paid service and disk are required because Render's free filesystem is ephemeral.
+
 ## First booking
 
 1. In a separate browser profile or private window, select **For workers** or **Sign in → Worker**. Create a worker account with a unique email and choose a trade. Opt in, then add a photo, years of experience and a description. Phone sharing is optional. A worker can change availability from Jobs.
