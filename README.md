@@ -17,7 +17,7 @@ Open [LocalWorks](http://127.0.0.1:4427). Without a port setting the server list
 
 ## Deploy
 
-The repository includes a Render Blueprint for a Node.js 24 web service with a persistent SQLite disk. Deploy it from the Render dashboard, then confirm the service URL matches `PUBLIC_ORIGIN` in `render.yaml`. The paid service and disk are required because Render's free filesystem is ephemeral.
+The repository includes a Render Blueprint for a free Node.js 24 web service. Deploy it from the Render dashboard, then confirm the service URL matches `PUBLIC_ORIGIN` in `render.yaml`. Render's free filesystem is ephemeral, so the SQLite database may reset after deploys or restarts; use a paid persistent disk for reliable data.
 
 ## First booking
 
